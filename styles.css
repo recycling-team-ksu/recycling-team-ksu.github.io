@@ -242,19 +242,21 @@ h1, h2, h3, h4 { margin: 0; font-weight: 800; }
   background-size: 100% 100%;
 }
 .tex-left {
-  left: -30px;
-  top: 5%;
-  width: 42%;
-  aspect-ratio: 300 / 950;
-  background-image: url(assets/img/cover/tex-left.png);
-  opacity: .55;
+  left: 0;
+  top: 58px;
+  width: 44%;
+  aspect-ratio: 380 / 600;
+  background-image: url(assets/img/cover/tex-left.svg);
+  opacity: .42;
+  -webkit-mask-image: linear-gradient(to right, #000 30%, transparent 80%);
+  mask-image: linear-gradient(to right, #000 30%, transparent 80%);
 }
 .tex-bottom {
   right: 0;
   bottom: 0;
-  width: 58%;
-  aspect-ratio: 520 / 409;
-  background-image: url(assets/img/cover/tex-bottom.png);
+  width: 56%;
+  aspect-ratio: 560 / 420;
+  background-image: url(assets/img/cover/tex-bottom.svg);
   opacity: .5;
 }
 
@@ -265,14 +267,14 @@ h1, h2, h3, h4 { margin: 0; font-weight: 800; }
   .tex-left {
     width: 30%;
     opacity: .5;
-    -webkit-mask-image: linear-gradient(to right, #000 28%, transparent 62%);
-    mask-image: linear-gradient(to right, #000 28%, transparent 62%);
+    -webkit-mask-image: linear-gradient(to right, #000 40%, transparent 92%);
+    mask-image: linear-gradient(to right, #000 40%, transparent 92%);
   }
   .tex-bottom {
     width: 44%;
-    opacity: .45;
-    -webkit-mask-image: linear-gradient(to left, #000 30%, transparent 66%);
-    mask-image: linear-gradient(to left, #000 30%, transparent 66%);
+    opacity: .5;
+    -webkit-mask-image: linear-gradient(to left, #000 34%, transparent 88%);
+    mask-image: linear-gradient(to left, #000 34%, transparent 88%);
   }
 }
 
@@ -915,9 +917,7 @@ h1, h2, h3, h4 { margin: 0; font-weight: 800; }
 .logos img {
   height: 46px;
   width: auto;
-  padding: 9px 12px;
-  border-radius: 12px;
-  background: #fff;
+  background: none;
   box-sizing: content-box;
 }
 .close-line {
@@ -1136,3 +1136,20 @@ body.locked { overflow: hidden; }
   .glow { animation: none !important; }
   .shot img { transform: none !important; }
 }
+
+/* separate video download, styled like the portfolio download */
+.video-dl-row { margin: 14px 0 0; }
+.video-dl {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border: 1px solid rgba(39, 196, 211, .55);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 13px;
+  text-decoration: none;
+  transition: background .25s var(--ease), border-color .25s var(--ease);
+}
+.video-dl:hover { background: rgba(39, 196, 211, .1); border-color: var(--teal); }
+.video-dl svg { width: 16px; height: 16px; fill: none; stroke: var(--teal); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }

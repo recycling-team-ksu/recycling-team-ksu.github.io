@@ -18,12 +18,15 @@
   } else {
     var io = new IntersectionObserver(function (entries) {
       for (var i = 0; i < entries.length; i++) {
+        var t = entries[i].target;
         if (entries[i].isIntersecting) {
-          entries[i].target.classList.add('is-in');
-          io.unobserve(entries[i].target);
+          t.classList.add('is-in');
+        } else if (entries[i].intersectionRatio === 0) {
+          /* reveal again whichever direction he comes back from */
+          t.classList.remove('is-in');
         }
       }
-    }, { rootMargin: '0px 0px -4% 0px', threshold: 0.01 });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: [0, 0.01] });
 
     for (var j = 0; j < items.length; j++) io.observe(items[j]);
   }
