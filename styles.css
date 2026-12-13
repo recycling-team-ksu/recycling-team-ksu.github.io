@@ -873,29 +873,15 @@ h1, h2, h3, h4 { margin: 0; font-weight: 800; }
   gap: 0;
 }
 .names li {
-  padding: 0;
-  border-top: 1px solid var(--hair-2);
-  font-size: 15px;
-}
-.names li:first-child { border-top: 1px solid var(--hair); }
-.names a.member {
   display: flex;
-  flex-direction: row;
   align-items: center;
   justify-content: space-between;
   gap: 14px;
   padding: 12px 2px;
-  color: inherit;
-  text-decoration: none;
-  border-radius: 12px;
-  transition: background .35s var(--ease), padding .35s var(--ease);
+  border-top: 1px solid var(--hair-2);
+  font-size: 15px;
 }
-.names a.member:hover,
-.names a.member:focus-visible {
-  background: rgba(39, 196, 211, .1);
-  padding-inline: 12px;
-  outline: none;
-}
+.names li:first-child { border-top: 1px solid var(--hair); }
 .names .nm { font-size: 15px; color: var(--ink); }
 .names .wa-pill {
   display: inline-flex;
@@ -909,6 +895,8 @@ h1, h2, h3, h4 { margin: 0; font-weight: 800; }
   font-size: 11.5px;
   font-weight: 700;
   line-height: 1.5;
+  text-decoration: none;
+  white-space: nowrap;
   transition: background .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease);
 }
 .names .wa-pill svg {
@@ -919,13 +907,13 @@ h1, h2, h3, h4 { margin: 0; font-weight: 800; }
   flex: 0 0 auto;
   fill: currentColor;
 }
-.names a.member:hover .wa-pill,
-.names a.member:focus-visible .wa-pill {
+.names .wa-pill:hover,
+.names .wa-pill:focus-visible {
   background: var(--teal);
   border-color: var(--teal);
   color: #0f2b2e;
+  outline: none;
 }
-
 .sup {
   margin: 26px 0 0;
   padding: 16px 18px;
