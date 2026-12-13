@@ -911,7 +911,14 @@ h1, h2, h3, h4 { margin: 0; font-weight: 800; }
   line-height: 1.5;
   transition: background .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease);
 }
-.names .wa-pill svg { width: 13px; height: 13px; fill: currentColor; flex: none; }
+.names .wa-pill svg {
+  width: 16px;
+  height: 16px;
+  max-width: 16px;
+  max-height: 16px;
+  flex: 0 0 auto;
+  fill: currentColor;
+}
 .names a.member:hover .wa-pill,
 .names a.member:focus-visible .wa-pill {
   background: var(--teal);
